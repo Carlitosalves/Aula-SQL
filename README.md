@@ -6,5 +6,5 @@ Este projeto foi feito em sala de aula para melhor conhecimento sobre Banco de D
 
 ## Tecnologias Utilizadas
 
-Todo feito em M<ySQL Workbench.
+Todo feito em MySQL Workbench.
 
